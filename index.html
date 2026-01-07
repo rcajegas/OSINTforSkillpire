@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSINT Skill Company</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #0a0a0a; color: #eaeaea; }
+        header { background: #111; padding: 20px; text-align: center; font-size: 28px; font-weight: bold; }
+        section { padding: 20px; line-height: 1.6; }
+        .container { max-width: 900px; margin: auto; }
+        .footer { text-align: center; padding: 20px; background: #111; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <header>OSINT Skill Company</header>
+
+    <section class="container">
+        <h2>About Us</h2>
+        <p>OSINT Skill Company was founded by CEO <strong>Reyvem</strong>, a curious mind passionate about open‑source investigation. The company started as a small group of analysts who enjoyed solving mysteries online. Over time, it grew into a global platform where learners develop the ability to track digital footprints, analyze public data, and uncover hidden patterns.</p>
+        <p>The story of OSINT Skill Company began when Reyvem discovered how powerful publicly available information could be in solving real‑world problems. From tracing abandoned domains to analyzing network exposures, the team built unique training challenges for new investigators.</p>
+        <!-- FLAG 1: OSINT{H1DD3N_IN_PAG3_SOURCE} -->
+    </section>
+
+    <section class="container">
+        <h2>Training Challenges</h2>
+        <p>Our OSINT challenges teach you how to search online data safely. A common tool investigators explore is Shodan — a search engine for internet‑connected devices. While we cannot run real Shodan queries here, pretend you are searching for an exposed database or misconfigured security panel.</p>
+        <p>Challenge Example: "A server running on port 8080 reveals a custom banner. Analyze its metadata to find a suspicious string."</p>
+        <!-- Hidden clue for FLAG 2 located via CSS class -->
+        <p class="secret">Nothing unusual here... or is there?</p>
+        <style>
+            .secret::after { content: "FLAG 2: OSINT{CSS_H1DDEN_FL4G}"; color: transparent; }
+        </style>
+    </section>
+
+    <section class="container">
+        <h2>Contact</h2>
+        <p>If you want to sharpen your OSINT skills, reach out to our training team. New challenges are added every week, and some contain digital artifacts you must trace across multiple pages.</p>
+
+        <!-- FLAG 3 hidden in HTML comment but encoded -->
+        <!-- RkxBRyAzOiBPU0lOVHtFTkNPREVELUNPTU1FTlR9 -->
+
+        <p>Tip: Sometimes the answers are closer than they appear. View page source, inspect elements, and decode suspicious strings.</p>
+    </section>
+
+    <div class="footer">© 2026 OSINT Skill Company</div>
+</body>
+</html>
